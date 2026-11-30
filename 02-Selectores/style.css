@@ -19,3 +19,124 @@ body{
     background-color: rgb(166, 0, 255);
     color: #ebe6e6;
 }
+
+/* 
+   1. Sasicos 
+   selector Universal Selecciona todos los elementos del html. Se utilizan un * y generalmente se usa para hacer un resset de los estilos por default
+
+  Selector de Elemento 
+
+
+
+
+
+
+*/
+
+*{
+    /* border:2px solid rgb(0, 0, 0) ; */
+}
+
+h1 {
+    color: rgb(58, 0, 81);
+}
+
+li {
+    color: rgb(255, 140, 0); 
+}
+
+/* 
+
+ 2 Selecciona los elemtos de html que tienen definida una clase o un id en sus artributos.
+
+  cLase se usa la notacion de punto : .nombre-clase 
+  id se usa la notacion de numeral: #nombreId
+
+
+*/
+.Losamo {
+    background-color: rgb(123, 0, 255);
+}
+
+#Meaman {
+    color: #000;
+    font-size: 48px;
+}   
+
+.frase {
+    color: aquamarine;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#aman {
+    background-color: rgb(72, 0, 108);
+}    
+
+/* 
+
+  Selectores combinados
+
+  Decendientes Seleccionan elementos dentro  de otros elementos
+
+  selector selector-interno {
+    }
+
+*/
+
+section h2 {
+    color: rgb(255, 0, 0);
+}
+
+body .galeria {
+    color: rgb(52, 0, 98);
+}
+
+.galeria .Mounstros {
+    background-color: rgb(55, 0, 79);
+}
+
+/* 
+
+ Hijos directos Selecciona los elementos que son hijos directos de un elemento padre
+
+ selector selector-hijos {
+
+ }
+
+
+*/
+
+.Mounstros > li {
+    border: 1px dashed #ff0000;
+    text-align: center;
+}   
+
+/* 
+
+ elemento  adyacente selecciona el primer elemento 
+
+ elemento + elementoAdyacente 
+
+
+
+
+*/
+.primero + li {
+    font-size: 2rem;
+    color: #ff0000;
+}
+
+/* 
+
+ hermanos general. seleccion todos los hermanos de un elemento
+
+ elemtoo elementoHermano }
+
+ }
+
+*/
+
+.primero ~ li {
+      font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+ text-decoration:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
